@@ -26,4 +26,4 @@ Studying coupled replicator dynamics for constrained resource allocation in mult
 
 ### Contact
 Based in Turin, Italy. Open to research fellowships, PhD positions, and quantitative R&D roles starting Spring 2027.  
-[LinkedIn](linkedin.com/in/martino-pasqualotto-6b7bab294) · [Email](mailto:martino.pasqualotto.2002@gmail.com)
+[LinkedIn](linkedin.com/in/martino-pasqualotto) · [Email](mailto:martino.pasqualotto.2002@gmail.com)
