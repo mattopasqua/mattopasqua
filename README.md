@@ -25,4 +25,4 @@ Julia, Python (NumPy, SciPy, Matplotlib), C++, Git, LaTeX, Jupyter.
 
 ### Contact
 Based in Turin, Italy. Open to research fellowships, PhD positions and quantitative R&D roles starting Spring 2027.  
-[LinkedIn](https://www.linkedin.com/in/martino-pasqualotto)
+[Website](https://mattopasqua.github.io) · [LinkedIn](https://www.linkedin.com/in/martino-pasqualotto)
